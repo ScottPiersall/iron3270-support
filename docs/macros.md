@@ -448,7 +448,8 @@ from another folder.
 ### One key for a whole task
 
 In the keymap editor (**Iron 3270: Edit Keyboard Map…**), bind any key, wheel direction or mouse button
-to `macro:NAME`. Or add toolbar buttons in `settings.json`:
+to `macro:NAME`. Or add toolbar buttons in your user `settings.json` (they're
+ignored in workspace settings):
 
 ```json
 "iron3270.macros.toolbar": [
